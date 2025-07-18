@@ -1,0 +1,3 @@
+[submodule "otus-submodule"]
+	path = otus-submodule
+	url = https://github.com/ivfedorov/otus
